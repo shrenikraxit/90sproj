@@ -1,0 +1,164 @@
+/* Basic page styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #101020;
+  color: #f4f4f4;
+}
+
+/* Main wrapper */
+#page-wrapper {
+  max-width: 960px;
+  margin: 20px auto;
+  padding: 20px 24px 40px;
+  background: #141428;
+  border: 3px solid #00ffff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+}
+
+/* Header */
+header {
+  text-align: center;
+  border-bottom: 2px solid #444;
+  padding-bottom: 20px;
+}
+
+header h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  font-size: 0.95rem;
+  color: #ccccff;
+}
+
+/* Navigation */
+nav {
+  margin-bottom: 16px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 8px;
+  padding: 6px 12px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 1px solid #00ffff;
+  border-radius: 4px;
+  color: #00ffff;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+nav a:hover {
+  background: #00ffff;
+  color: #141428;
+}
+
+/* GIF rows and images */
+.gif-row {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gif-img,
+.png-img {
+  max-height: 90px;
+}
+
+/* Framed images */
+.framed {
+  border: 2px solid #ff00ff;
+  padding: 4px;
+  background: #000000;
+}
+
+/* Sections */
+.section {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid #333;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* Inline images row */
+.inline-images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 18px;
+  flex-wrap: wrap;
+}
+
+/* Lists */
+.section ul,
+.section ol {
+  margin-left: 1.2rem;
+}
+
+/* Links area in music section */
+.links {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.links a {
+  color: #00ffff;
+  text-decoration: none;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  border: 1px solid #555;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #22224a;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background: #1a1a35;
+}
+
+tbody tr:nth-child(odd) {
+  background: #111122;
+}
+
+/* Footer */
+footer {
+  margin-top: 28px;
+  padding-top: 10px;
+  border-top: 1px solid #444;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #bbbbdd;
+}
